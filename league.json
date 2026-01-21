@@ -1,0 +1,9 @@
+{
+  "league_name": "Liga Sanrafaelina de Fútbol",
+  "short_name": "Liga San Rafael",
+  "country": "Argentina",
+  "tier": 5,
+  "teams": 10,
+  "format": "round_robin",
+  "promotion_to": "Torneo Regional Federal Amateur"
+}
